@@ -1,3 +1,4 @@
+from time import time_ns
 from os.path import dirname, realpath
 from collections import Counter
 from math import prod
@@ -15,6 +16,7 @@ def partTwo(data: list[int]) -> int:
     return prod(num for num, _ in sorted(Counter(data).items(), key=lambda x: x[1])[0:3])
 
 if __name__ == "__main__":
+    start: time_ns = time_ns()
     data: list[int] = fetchData(DATA)
-    print(partOne(data))
-    print(partTwo(data))
+    print(f"Part One: {str(partOne(data)):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")
+    print(f"Part Two: {str(partTwo(data)):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")

@@ -1,3 +1,4 @@
+from time import time_ns
 from os.path import dirname, realpath
 
 TEST: str = open(f"{dirname(realpath(__file__))}\\test.txt").read()
@@ -34,5 +35,6 @@ def partTwo(data: list[str]) -> int:
     return distance
 
 if __name__ == "__main__":
-    print(partOne(fetchData(DATA)))
-    print(partTwo(fetchData(DATA)))
+    start: time_ns = time_ns()
+    print(f"Part One: {str(partOne(fetchData(TEST))):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")
+    print(f"Part Two: {str(partTwo(fetchData(TEST))):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")
