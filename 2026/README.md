@@ -5,13 +5,13 @@ This is my input regarding the Advent of Code 2026 challenge.
 
 | Days Completed | Parts Completed | Stars Accumulated |
 | :------------: | :-------------: | :---------------: |
-| 02/12          | 04/24           | :star::star::star::star:                  |
+| 03/12          | 06/24           | :star::star::star::star::star::star: |
 
 | Day                                               | Puzzle Input File         | Solution File           | Part One | Part Two | Total Stars   |
 | ------------------------------------------------- | :------------------------ | :---------------------- | :------: | :------: | :-----------: |
 | [Day 1 - Dusty Shed][DAY_1]                       | [Puzzle Input][PUZZLE_1]  | [Solution][SOLUTION_1]  | :star:   | :star:   | :star::star:  |
 | [Day 2 - Fulminating Farmland][DAY_2]             | [Puzzle Input][PUZZLE_2]  | [Solution][SOLUTION_2]  | :star:   | :star:   | :star::star:  |
-| [Day 3 - ][DAY_3]                                 | [Puzzle Input][PUZZLE_3]  | [Solution][SOLUTION_3]  |    |    |   |
+| [Day 3 - Foggy Forest][DAY_3]                     | [Puzzle Input][PUZZLE_3]  | [Solution][SOLUTION_3]  | :star:   | :star:   | :star::star:  |
 | [Day 4 - ][DAY_4]                                 | [Puzzle Input][PUZZLE_4]  | [Solution][SOLUTION_4]  |    |    |   |
 | [Day 5 - ][DAY_5]                                 | [Puzzle Input][PUZZLE_5]  | [Solution][SOLUTION_5]  |    |    |   |
 | [Day 6 - ][DAY_6]                                 | [Puzzle Input][PUZZLE_6]  | [Solution][SOLUTION_6]  |    |    |   |
