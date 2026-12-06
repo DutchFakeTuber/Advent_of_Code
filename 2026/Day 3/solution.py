@@ -9,7 +9,8 @@ def fetchData(data: str) -> set[tuple[int, int]]:
 
 def partOne(data: set[tuple[int, int]]) -> int:
     count: int = 0
-    maxRow, maxCol = max(*data, key=lambda x: x[0])[0], max(*data, key=lambda x: x[1])[1]
+    maxRow: int = max(*data, key=lambda x: x[0])[0]
+    maxCol: int = max(*data, key=lambda x: x[1])[1]
     for row, col in data:
         step: int = 1
         while row+step <= maxRow and col+step <= maxCol:
@@ -20,16 +21,16 @@ def partOne(data: set[tuple[int, int]]) -> int:
 
 def partTwo(data: set[tuple[int, int]]) -> int:
     count: int = partOne(data)
-    for row, col in sorted(data, key=lambda x: x[0]):
+    for row, col in data:
         for r_tree, c_tree in {(r, c) for r, c in data if r>row and c>col}:
-            third = (r_tree + (c_tree-col), c_tree - (r_tree-row))
-            fourth = (third[0] - (r_tree-row), third[1] - (c_tree-col))
+            third: tuple[int, int] = (r_tree + (c_tree-col), c_tree - (r_tree-row))
+            fourth: tuple[int, int] = (third[0] - (r_tree-row), third[1] - (c_tree-col))
             if third in data and fourth in data:
                 count += 1
     return count
 
 if __name__ == "__main__":
     start: time_ns = time_ns()
-    data: set[tuple[int, int]] = fetchData(TEST)
+    data: set[tuple[int, int]] = fetchData(DATA)
     print(f"Part One: {str(partOne(data)):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")
     print(f"Part Two: {str(partTwo(data)):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")

@@ -16,5 +16,5 @@ def partTwo(data: ...) -> int:
 if __name__ == "__main__":
     start: time_ns = time_ns()
     data: ... = fetchData(DATA)
-    print(partOne(data))
-    print(partTwo(data))
+    print(f"Part One: {str(partOne(data)):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")
+    print(f"Part Two: {str(partTwo(data)):10} - Time Elapsed: {(time_ns() - start)/1e6:.3f} ms")

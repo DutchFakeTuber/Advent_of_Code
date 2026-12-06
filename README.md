@@ -3,7 +3,7 @@ Advent of Code spanning over multiple years. First started with the 2021 advent 
 
 | Year                   | Days Completed | Tasks Completed | Stars Collected |
 | :--------------------: | :------------: | :-------------: | :-------------: |
-| [2026](2026/README.md) | 03/12          | 06/24           | :star:x06       |
+| [2026](2026/README.md) | 05/12          | 10/24           | :star:x10       |
 | [2025](2025/README.md) | 12/12          | 24/24           | :star:x24       |
 | [2024](2024/README.md) | 25/25          | 50/50           | :star:x50       |
 | [2023](2023/README.md) | 25/25          | 50/50           | :star:x50       |
