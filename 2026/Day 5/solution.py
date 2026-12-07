@@ -57,10 +57,8 @@ def partTwo(data: list[str]) -> int:
     queue: deque = deque()
     found: set = {0}
     queue.append(0)
-    
     while queue:
         value: int = queue.popleft()
-        
         for execute in data:
             newValue: int = Button(sequence=tuple([execute]), value=value).value
             if newValue not in found:

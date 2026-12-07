@@ -5,7 +5,7 @@ This is my input regarding the Advent of Code 2026 challenge.
 
 | Days Completed | Parts Completed | Stars Accumulated |
 | :------------: | :-------------: | :---------------: |
-| 05/12          | 10/24           | :star::star::star::star::star::star:<br>:star::star::star::star: |
+| 06/12          | 12/24           | :star::star::star::star::star::star:<br>:star::star::star::star::star::star:<br> |
 
 | Day                                               | Puzzle Input File         | Solution File           | Part One | Part Two | Total Stars   |
 | ------------------------------------------------- | :------------------------ | :---------------------- | :------: | :------: | :-----------: |
@@ -15,7 +15,7 @@ This is my input regarding the Advent of Code 2026 challenge.
 | [Day 4 - Perilous Pier][DAY_4]                    | [Puzzle Input][PUZZLE_4]  | [Solution][SOLUTION_4]  | :star:   | :star:   | :star::star:  |
 | [Day 5 - Rhythmic Factory][DAY_5]                 | [Puzzle Input][PUZZLE_5]  | [Solution][SOLUTION_5]  | :star:   | :star:   | :star::star:  |
 | [Day 6 - Obscured Airfield][DAY_6]                | [Puzzle Input][PUZZLE_6]  | [Solution][SOLUTION_6]  |    |    |   |
-| [Day 7 - ][DAY_7]                                 | [Puzzle Input][PUZZLE_7]  | [Solution][SOLUTION_7]  |    |    |   |
+| [Day 7 - Lava Flows][DAY_7]                       | [Puzzle Input][PUZZLE_7]  | [Solution][SOLUTION_7]  | :star:   | :star:   | :star::star:  |
 | [Day 8 - ][DAY_8]                                 | [Puzzle Input][PUZZLE_8]  | [Solution][SOLUTION_8]  |    |    |   |
 | [Day 9 - ][DAY_9]                                 | [Puzzle Input][PUZZLE_9]  | [Solution][SOLUTION_9]  |    |    |   |
 | [Day 10 - ][DAY_10]                               | [Puzzle Input][PUZZLE_10] | [Solution][SOLUTION_10] |    |    |   |
