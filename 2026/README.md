@@ -5,7 +5,7 @@ This is my input regarding the Advent of Code 2026 challenge.
 
 | Days Completed | Parts Completed | Stars Accumulated |
 | :------------: | :-------------: | :---------------: |
-| 07/12          | 14/24           | :star::star::star::star::star::star:<br>:star::star::star::star::star::star:<br>:star::star: |
+| 08/12          | 16/24           | :star::star::star::star::star::star:<br>:star::star::star::star::star::star:<br>:star::star::star::star: |
 
 | Day                                               | Puzzle Input File         | Solution File           | Part One | Part Two | Total Stars   |
 | ------------------------------------------------- | :------------------------ | :---------------------- | :------: | :------: | :-----------: |
@@ -14,11 +14,11 @@ This is my input regarding the Advent of Code 2026 challenge.
 | [Day 3 - Foggy Forest][DAY_3]                     | [Puzzle Input][PUZZLE_3]  | [Solution][SOLUTION_3]  | :star:   | :star:   | :star::star:  |
 | [Day 4 - Perilous Pier][DAY_4]                    | [Puzzle Input][PUZZLE_4]  | [Solution][SOLUTION_4]  | :star:   | :star:   | :star::star:  |
 | [Day 5 - Rhythmic Factory][DAY_5]                 | [Puzzle Input][PUZZLE_5]  | [Solution][SOLUTION_5]  | :star:   | :star:   | :star::star:  |
-| [Day 6 - Obscured Airfield][DAY_6]                | [Puzzle Input][PUZZLE_6]  | [Solution][SOLUTION_6]  |    |    |   |
+| [Day 6 - Obscured Airfield][DAY_6]                | [Puzzle Input][PUZZLE_6]  | [Solution][SOLUTION_6]  | :star:   | :star:   | :star::star:  |
 | [Day 7 - Lava Flows][DAY_7]                       | [Puzzle Input][PUZZLE_7]  | [Solution][SOLUTION_7]  | :star:   | :star:   | :star::star:  |
 | [Day 8 - Word Pass][DAY_8]                        | [Puzzle Input][PUZZLE_8]  | [Solution][SOLUTION_8]  | :star:   | :star:   | :star::star:  |
-| [Day 9 - ][DAY_9]                                 | [Puzzle Input][PUZZLE_9]  | [Solution][SOLUTION_9]  |    |    |   |
-| [Day 10 - ][DAY_10]                               | [Puzzle Input][PUZZLE_10] | [Solution][SOLUTION_10] |    |    |   |
+| [Day 9 - Peaceful Parlor][DAY_9]                  | [Puzzle Input][PUZZLE_9]  | [Solution][SOLUTION_9]  |    |    |   |
+| [Day 10 - Icy Expanse][DAY_10]                    | [Puzzle Input][PUZZLE_10] | [Solution][SOLUTION_10] |    |    |   |
 | [Day 11 - ][DAY_11]                               | [Puzzle Input][PUZZLE_11] | [Solution][SOLUTION_11] |    |    |   |
 | [Day 12 - ][DAY_12]                               | [Puzzle Input][PUZZLE_12] | [Solution][SOLUTION_12] |    |    |   |
 
